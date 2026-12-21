@@ -1,0 +1,6 @@
+@ProductsAPIexam_HostAddress = http://localhost:5090
+
+GET {{ProductsAPIexam_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
